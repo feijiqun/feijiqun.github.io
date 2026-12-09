@@ -6,7 +6,6 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="robots" content="noindex,follow">
     <link rel="shortcut icon" href="/assets/images/favicon.png">
-    <script src="../sw.js"></script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7431027634092046" crossorigin="anonymous"></script>
     <!--Google Analytics(gtag)-->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-RHVG82T5BT"></script>
@@ -113,7 +112,7 @@
         var jump_url = atob("ZGlhbmJhb3NvdXN1by5jb20=");
         var domain = window.location.host;
         document.title = "正在跳转至@" + username + "...";
-        if ((domain == jump_url || domain == "localhost:1313") && username) {
+        if ((domain == jump_url || domain == "www." + jump_url || domain == "localhost:1313") && username) {
             setTimeout(function () {
                 window.location.href = "https://t.me/" + username;
             }, 3000)

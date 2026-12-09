@@ -16,6 +16,7 @@
     <meta name=yandex-verification content="66b1ca86347489b2">
     <link rel=manifest href=/manifest.json>
     <title>反集邮俱乐部 @embyyyds | 电报群 飞机群 - Telegram频道群组导航</title>
+    <link rel=canonical href="https://dianbaosousuo.com/detail/embyyyds/">
     <link rel="shortcut icon" href=/assets/images/favicon.png>
     <link rel=stylesheet id=block-library-css href=/assets/css/block-library.min-5.6.2.css?v=5d888445 type=text/css media=all>
     <link rel=stylesheet id=bootstrap-css href=/assets/css/bootstrap.min-4.3.1.css?v=202aec38 type=text/css media=all>
@@ -27,7 +28,6 @@
     <script type=text/javascript src=/assets/js/content-search.js?v=b740b3c4 id=content-search-js></script>
     <script defer src="https://events.vercount.one/js"></script>
     <script src=https://cdn.jsdelivr.net/npm/sweetalert2@11></script>
-    <script src=../sw.js></script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7431027634092046" crossorigin=anonymous></script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-RHVG82T5BT"></script>
     <script>window.dataLayer = window.dataLayer || [];
@@ -244,9 +244,8 @@
                     </div>
                     <script type=text/javascript>window.onload = function () {
                         var e = atob("ZGlhbmJhb3NvdXN1by5jb20="), t = window.location.host;
-                        t != e && t != "localhost:1313" && (Swal.fire("参数错误", "", "error"), setTimeout(function () {
-                            window.location.href = "https://" + e
-                        }, 3e3))
+                        // 不在正式域名上时，跳到 dianbaosousuo.com 的同一页面
+                        t != e && !/^(localhost|127\.0\.0\.1)(:\d+)?$/.test(t) && window.location.replace("https://" + e + location.pathname + location.search + location.hash)
                     };
 
                     function swalert() {
